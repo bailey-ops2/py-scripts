@@ -1,0 +1,9 @@
+# bailey-ops2/py-scripts
+.cache/
+Thumbs.db
+.pytest_cache/
+.DS_Store
+*.swp
+__pycache__/
+.venv/
+*.pyc
